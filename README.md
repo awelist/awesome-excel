@@ -111,6 +111,7 @@ Collections of spreadsheet templates and dashboard resources.
 
 - [Vertex42](https://www.vertex42.com/) — Spreadsheet templates for business and personal use.
 - [Spreadsheet123](https://www.spreadsheet123.com/) — Free spreadsheet templates.
+- [Digital Product Seller Ledger Sample](https://github.com/Ronnie2025/xianyu-virtual-product-ledger-sample) — MIT-licensed CSV ledger sample for small digital product sellers tracking orders, platform fees, product costs, refunds, gross margin, and weekly review actions.
 - [Template.net](https://www.template.net/) — Excel templates for multiple use cases.
 - [Microsoft Templates](https://create.microsoft.com/templates) — Official Excel templates.
 - [Excel Dashboard Templates](https://www.exceldashboardschool.com/) — Dashboard examples and templates.
