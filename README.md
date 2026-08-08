@@ -60,6 +60,7 @@ Resources focused on Excel formulas and calculations.
 - [Ablebits Formula Examples](https://www.ablebits.com/) — Formula guides and practical examples.
 - [Excel Formula Bot](https://excelformulabot.com/) — AI-powered formula generation and explanation.
 - [Formula HQ](https://formulahq.com/) — Formula reference and examples.
+- [Can I Spreadsheet?](https://canispreadsheet.com/) — Cross-app formula compatibility reference showing whether a function behaves the same in Excel, Google Sheets, and LibreOffice, with LibreOffice results verified by executing each formula. Includes a formula checker and an open dataset.
 
 ## Data Analysis & Visualization
 
