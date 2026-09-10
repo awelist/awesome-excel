@@ -59,6 +59,7 @@ Resources focused on Excel formulas and calculations.
 - [Spreadsheeto Function Library](https://spreadsheeto.com/) — Function tutorials and examples.
 - [Ablebits Formula Examples](https://www.ablebits.com/) — Formula guides and practical examples.
 - [Excel Formula Bot](https://excelformulabot.com/) — AI-powered formula generation and explanation.
+- [ExcelTool](https://exceltool.io/) — Free online Excel tools to convert, view, edit, and repair spreadsheets in the browser.
 - [Formula HQ](https://formulahq.com/) — Formula reference and examples.
 
 ## Data Analysis & Visualization
