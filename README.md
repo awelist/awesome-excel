@@ -93,6 +93,7 @@ Tools and resources for automating Excel workflows.
 - [Wise Owl VBA Tutorials](https://www.wiseowl.co.uk/) — VBA training resources.
 - [Automate Excel](https://www.automateexcel.com/) — VBA guides and code examples.
 - [Office Scripts](https://learn.microsoft.com/office/dev/scripts/) — Modern automation framework for Excel on the web.
+- [Spreadsheet Automation Packs](https://ljm2002cn.github.io/automation-packs/) — Free one-command CSV/Excel deduplication tool paired with Google Apps Script, n8n, and Python batch cleanup workflows.
 
 ## Excel Add-ins
 
