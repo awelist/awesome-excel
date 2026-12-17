@@ -103,6 +103,7 @@ Extensions and tools that enhance Excel functionality.
 - [ASAP Utilities](https://www.asap-utilities.com/) — Popular Excel utility add-in.
 - [XLTools](https://xltools.net/) — Productivity and data management add-ins.
 - [Power-user](https://www.powerusersoftwares.com/) — Reporting and productivity add-in.
+- [TableCrisp](https://tablecrisp.com/html-to-excel) — Free local browser HTML/Markdown/CSV-to-Excel (.xlsx) converter and [MIT fixture suite](https://github.com/pavelbelov92/tablecrisp-table-fixtures) with automatic @ Text protection against 7.20E+18 and leading-zero loss.
 - [Think-cell](https://www.think-cell.com/) — Advanced charting and reporting tools.
 
 ## Templates & Dashboards
