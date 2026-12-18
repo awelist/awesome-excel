@@ -116,6 +116,7 @@ Collections of spreadsheet templates and dashboard resources.
 - [Microsoft Templates](https://create.microsoft.com/templates) — Official Excel templates.
 - [Excel Dashboard Templates](https://www.exceldashboardschool.com/) — Dashboard examples and templates.
 - [Smartsheet Templates](https://www.smartsheet.com/) — Spreadsheet and project management templates.
+- [Quote Follow-Up Tracker](https://github.com/faasss/quote-follow-up-tracker) — Free spreadsheet that turns a quote date into Day 2, Day 5, and Day 9 follow-up dates, with a short script for each step.
 
 ## Books & Reference Guides
 
