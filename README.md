@@ -116,6 +116,7 @@ Collections of spreadsheet templates and dashboard resources.
 - [Microsoft Templates](https://create.microsoft.com/templates) — Official Excel templates.
 - [Excel Dashboard Templates](https://www.exceldashboardschool.com/) — Dashboard examples and templates.
 - [Smartsheet Templates](https://www.smartsheet.com/) — Spreadsheet and project management templates.
+- [Free 13-Week Cash Flow Forecast Template](https://businessworkbooks.gumroad.com/l/13-week-cash-flow-free) — Weekly cash flow forecast workbook for small businesses, built from lists of invoices, bills and recurring costs.
 
 ## Books & Reference Guides
 
