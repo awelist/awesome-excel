@@ -82,6 +82,7 @@ Resources for data transformation, modeling, and business intelligence.
 - [Enterprise DNA](https://enterprisedna.co/) — Data modeling and analytics training.
 - [DAX Guide](https://dax.guide/) — Reference guide for DAX functions.
 - [Power Query Academy](https://www.powerquery.academy/) — Learning resources for Power Query.
+- [Join Zoho Desk Cases and Threads in Excel](https://exportferry.com/join-zoho-desk-cases-threads-excel) — Practice keeping long IDs as text, appending CSV parts and tracing unmatched replies in Power Query.
 
 ## VBA & Automation
 
