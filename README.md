@@ -116,6 +116,7 @@ Collections of spreadsheet templates and dashboard resources.
 - [Microsoft Templates](https://create.microsoft.com/templates) — Official Excel templates.
 - [Excel Dashboard Templates](https://www.exceldashboardschool.com/) — Dashboard examples and templates.
 - [Smartsheet Templates](https://www.smartsheet.com/) — Spreadsheet and project management templates.
+- [RichSignal Pro Trading Journal — Excel Dashboard](https://ocruser.gumroad.com/l/trading-journal-excel) — Paid ($29 one-time) Excel trading journal dashboard with a 210-row trade log, eight automatic KPI cards, an equity curve, five breakdown tables and a weekly review sheet.
 
 ## Books & Reference Guides
 
