@@ -116,6 +116,7 @@ Collections of spreadsheet templates and dashboard resources.
 - [Microsoft Templates](https://create.microsoft.com/templates) — Official Excel templates.
 - [Excel Dashboard Templates](https://www.exceldashboardschool.com/) — Dashboard examples and templates.
 - [Smartsheet Templates](https://www.smartsheet.com/) — Spreadsheet and project management templates.
+- [Domain Renewal Tracker](https://domains.fun/domain-renewal-tracker) — Excel workbook that annualizes multi-year domain renewals, flags duplicate names and summarizes upcoming expirations.
 
 ## Books & Reference Guides
 
