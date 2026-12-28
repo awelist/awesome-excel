@@ -49,6 +49,7 @@ Courses, tutorials, and structured learning resources.
 - [LinkedIn Learning](https://www.linkedin.com/learning/) — Excel learning paths and courses.
 - [Udemy Excel Courses](https://www.udemy.com/) — Practical Excel training programs.
 - [Excel Campus](https://www.excelcampus.com/) — Excel tutorials and productivity tips.
+- [Nail Excel](https://nailexcel.com/) — Interactive Excel exercises in a browser grid, with hints for common mistakes.
 
 ## Formulas & Functions
 
