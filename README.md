@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, add-ins, templates, tutorials, formulas, automation tools, learning resources, and communities for Microsoft Excel.
+
+Microsoft Excel remains one of the most widely used tools for data analysis, reporting, financial modeling, business intelligence, automation, and productivity. From simple spreadsheets to advanced dashboards and enterprise workflows, Excel continues to play a critical role across industries.
+
+This list is intended for analysts, accountants, financial professionals, data practitioners, business users, researchers, educators, students, and anyone who uses Excel professionally or personally.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Official Resources](#official-resources)
@@ -19,14 +27,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, add-ins, templates, tutorials, formulas, automation tools, learning resources, and communities for Microsoft Excel.
-
-Microsoft Excel remains one of the most widely used tools for data analysis, reporting, financial modeling, business intelligence, automation, and productivity. From simple spreadsheets to advanced dashboards and enterprise workflows, Excel continues to play a critical role across industries.
-
-This list is intended for analysts, accountants, financial professionals, data practitioners, business users, researchers, educators, students, and anyone who uses Excel professionally or personally.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Official Resources
 
