@@ -107,6 +107,7 @@ Extensions and tools that enhance Excel functionality.
 - [Power-user](https://www.powerusersoftwares.com/) — Reporting and productivity add-in.
 - [TableCrisp](https://tablecrisp.com/html-to-excel) — Free local browser HTML/Markdown/CSV-to-Excel (.xlsx) converter and [MIT fixture suite](https://github.com/pavelbelov92/tablecrisp-table-fixtures) with automatic @ Text protection against 7.20E+18 and leading-zero loss.
 - [Think-cell](https://www.think-cell.com/) — Advanced charting and reporting tools.
+- [Zetrenoid](https://zetrenoid.com/) - Free browser-based Excel tools: remove duplicates, split sheets and convert Excel files to SQL. No sign up, and files stay on your device.
 
 ## Templates & Dashboards
 
