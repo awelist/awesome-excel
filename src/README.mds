@@ -1,6 +1,6 @@
 doc "Awesome Excel" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
   | > A curated list of tools, add-ins, templates, tutorials, formulas, automation tools, learning resources, and communities for Microsoft Excel.
   |
@@ -8,7 +8,7 @@ doc "Awesome Excel" {
   |
   | This list is intended for analysts, accountants, financial professionals, data practitioners, business users, researchers, educators, students, and anyone who uses Excel professionally or personally.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 toc = auto
   section "Official Resources" {
@@ -125,16 +125,16 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Business Intelligence](https://github.com/brandonhimpfen/awesome-business-intelligence) — Tools and learning resources for Business Intelligence.
-    | - [Awesome Data Analytics](https://github.com/brandonhimpfen/awesome-data-analytics) — Tools, platforms, and frameworks for data analytics.
-    | - [Awesome Data Science](https://github.com/brandonhimpfen/awesome-data-science) — Tools, datasets, workflows, and learning resources for data science.
-    | - [Awesome SQL](https://github.com/brandonhimpfen/awesome-sql) — SQL databases, tools, clients, and learning resources.
-    | - [Awesome Power BI](https://github.com/brandonhimpfen/awesome-power-bi) — Tools, resources, and learning materials for Power BI.
-    | - [Awesome Productivity](https://github.com/brandonhimpfen/awesome-productivity) — Productivity tools and workflows.
-    | - [Awesome Finance](https://github.com/brandonhimpfen/awesome-finance) — Tools, platforms, datasets, and resources for finance.
-    | - [Awesome Economics](https://github.com/brandonhimpfen/awesome-economics) — Datasets, tools, models, and learning resources for economics.
-    | - [Awesome Online Learning](https://github.com/brandonhimpfen/awesome-online-learning) — Platforms and resources for online education.
-    | - [Awesome Self-Learning](https://github.com/brandonhimpfen/awesome-self-learning) — Resources and methodologies for independent learning.
+    | - [Awesome Business Intelligence](https://github.com/awelist/awesome-business-intelligence) — Tools and learning resources for Business Intelligence.
+    | - [Awesome Data Analytics](https://github.com/awelist/awesome-data-analytics) — Tools, platforms, and frameworks for data analytics.
+    | - [Awesome Data Science](https://github.com/awelist/awesome-data-science) — Tools, datasets, workflows, and learning resources for data science.
+    | - [Awesome SQL](https://github.com/awelist/awesome-sql) — SQL databases, tools, clients, and learning resources.
+    | - [Awesome Power BI](https://github.com/awelist/awesome-power-bi) — Tools, resources, and learning materials for Power BI.
+    | - [Awesome Productivity](https://github.com/awelist/awesome-productivity) — Productivity tools and workflows.
+    | - [Awesome Finance](https://github.com/awelist/awesome-finance) — Tools, platforms, datasets, and resources for finance.
+    | - [Awesome Economics](https://github.com/awelist/awesome-economics) — Datasets, tools, models, and learning resources for economics.
+    | - [Awesome Online Learning](https://github.com/awelist/awesome-online-learning) — Platforms and resources for online education.
+    | - [Awesome Self-Learning](https://github.com/awelist/awesome-self-learning) — Resources and methodologies for independent learning.
   }
 
   section "Contribute" {
